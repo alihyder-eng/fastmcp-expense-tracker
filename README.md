@@ -30,8 +30,8 @@ Connect the server to an MCP-compatible AI client such as Claude Desktop to inte
 
 ## Repository
 
-[https://github.com/alihyder-eng/fastmcp-expense-tracker](https://github.com/alihyder-eng/fastmcp-expense-tracker)
+[https://github.com/alihyder-eng/fastmcp-expense-tracker]
 
-```
+
 
 
